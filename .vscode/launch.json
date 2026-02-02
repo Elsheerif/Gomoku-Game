@@ -1,0 +1,14 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python: Gomoku Game",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/GomokuGame v2.py",
+            "console": "integratedTerminal",
+            "justMyCode": true,
+            "python": "${workspaceFolder}/venv/Scripts/python.exe"
+        }
+    ]
+}
